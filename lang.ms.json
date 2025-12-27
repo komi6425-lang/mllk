@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Log Masuk",
+    "email": "E-mel",
+    "password": "Kata laluan",
+    "button": "Teruskan"
+  },
+  "create": {
+    "title": "Buat akaun (beli kad)",
+    "choose": "Pilih jenis kad",
+    "submit": "Hantar permintaan"
+  },
+  "dashboard": {
+    "title": "Panel pengguna",
+    "cards": "Kad anda",
+    "logout": "Log keluar",
+    "refcode": "Kod rujukan anda:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

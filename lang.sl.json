@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "password": "Password",
+    "button": "Login"
+  },
+  "create": {
+    "title": "Create Account (Buy card)",
+    "choose": "Choose card type",
+    "submit": "Create Request"
+  },
+  "dashboard": {
+    "title": "User Dashboard",
+    "cards": "Your Cards",
+    "logout": "Logout",
+    "refcode": "Your referral code:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

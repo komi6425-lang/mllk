@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Bejelentkezés",
+    "email": "E‑mail",
+    "password": "Jelszó",
+    "button": "Folytatás"
+  },
+  "create": {
+    "title": "Fiók létrehozása (kártyavásárlás)",
+    "choose": "Válassz kártyatípust",
+    "submit": "Kérelem elküldése"
+  },
+  "dashboard": {
+    "title": "Felhasználói panel",
+    "cards": "Kártyáid",
+    "logout": "Kijelentkezés",
+    "refcode": "Ajánlókódod:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Log ind",
+    "email": "E‑mail",
+    "password": "Adgangskode",
+    "button": "Fortsæt"
+  },
+  "create": {
+    "title": "Opret konto (køb kort)",
+    "choose": "Vælg korttype",
+    "submit": "Send anmodning"
+  },
+  "dashboard": {
+    "title": "Brugerpanelet",
+    "cards": "Dine kort",
+    "logout": "Log ud",
+    "refcode": "Din henvisningskode:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

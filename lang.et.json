@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Logi sisse",
+    "email": "E‑post",
+    "password": "Parool",
+    "button": "Jätka"
+  },
+  "create": {
+    "title": "Loo konto (osta kaart)",
+    "choose": "Vali kaarditüüp",
+    "submit": "Saada taotlus"
+  },
+  "dashboard": {
+    "title": "Kasutajapaneel",
+    "cards": "Sinu kaardid",
+    "logout": "Logi välja",
+    "refcode": "Sinu soovituskood:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

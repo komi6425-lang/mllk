@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Giriş yap",
+    "email": "E‑posta",
+    "password": "Şifre",
+    "button": "Devam et"
+  },
+  "create": {
+    "title": "Hesap oluştur (kart satın al)",
+    "choose": "Kart türünü seç",
+    "submit": "Talebi gönder"
+  },
+  "dashboard": {
+    "title": "Kullanıcı paneli",
+    "cards": "Kartların",
+    "logout": "Çıkış yap",
+    "refcode": "Referans kodun:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

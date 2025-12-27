@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Iniciar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "button": "Entrar"
+  },
+  "create": {
+    "title": "Crear cuenta (comprar tarjeta)",
+    "choose": "Elige el tipo de tarjeta",
+    "submit": "Enviar solicitud"
+  },
+  "dashboard": {
+    "title": "Panel del usuario",
+    "cards": "Tus tarjetas",
+    "logout": "Cerrar sesión",
+    "refcode": "Tu código de referido:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

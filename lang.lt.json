@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Prisijungti",
+    "email": "El. paštas",
+    "password": "Slaptažodis",
+    "button": "Tęsti"
+  },
+  "create": {
+    "title": "Sukurti paskyrą (pirkti kortelę)",
+    "choose": "Pasirink kortelės tipą",
+    "submit": "Siųsti užklausą"
+  },
+  "dashboard": {
+    "title": "Naudotojo skydelis",
+    "cards": "Tavo kortelės",
+    "logout": "Atsijungti",
+    "refcode": "Tavo kvietimo kodas:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

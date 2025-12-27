@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "התחברות",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "button": "המשך"
+  },
+  "create": {
+    "title": "יצירת חשבון (קניית כרטיס)",
+    "choose": "בחר סוג כרטיס",
+    "submit": "שלח בקשה"
+  },
+  "dashboard": {
+    "title": "לוח משתמש",
+    "cards": "הכרטיסים שלך",
+    "logout": "התנתק",
+    "refcode": "קוד ההפניה שלך:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

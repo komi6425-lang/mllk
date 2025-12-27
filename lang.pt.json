@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Entrar",
+    "email": "E-mail",
+    "password": "Senha",
+    "button": "Entrar"
+  },
+  "create": {
+    "title": "Criar conta (comprar cartão)",
+    "choose": "Escolha o tipo de cartão",
+    "submit": "Enviar pedido"
+  },
+  "dashboard": {
+    "title": "Painel do usuário",
+    "cards": "Seus cartões",
+    "logout": "Sair",
+    "refcode": "Seu código de indicação:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

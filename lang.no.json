@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Logg inn",
+    "email": "E‑post",
+    "password": "Passord",
+    "button": "Fortsett"
+  },
+  "create": {
+    "title": "Opprett konto (kjøp kort)",
+    "choose": "Velg korttype",
+    "submit": "Send forespørsel"
+  },
+  "dashboard": {
+    "title": "Brukerpanel",
+    "cards": "Dine kort",
+    "logout": "Logg ut",
+    "refcode": "Din vervekode:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

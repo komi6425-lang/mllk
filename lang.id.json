@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Masuk",
+    "email": "Email",
+    "password": "Kata sandi",
+    "button": "Lanjut"
+  },
+  "create": {
+    "title": "Buat akun (beli kartu)",
+    "choose": "Pilih jenis kartu",
+    "submit": "Kirim permintaan"
+  },
+  "dashboard": {
+    "title": "Panel pengguna",
+    "cards": "Kartu kamu",
+    "logout": "Keluar",
+    "refcode": "Kode referal kamu:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Zaloguj się",
+    "email": "E‑mail",
+    "password": "Hasło",
+    "button": "Zaloguj"
+  },
+  "create": {
+    "title": "Utwórz konto (kup kartę)",
+    "choose": "Wybierz typ karty",
+    "submit": "Wyślij zgłoszenie"
+  },
+  "dashboard": {
+    "title": "Panel użytkownika",
+    "cards": "Twoje karty",
+    "logout": "Wyloguj się",
+    "refcode": "Twój kod polecenia:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

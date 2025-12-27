@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Prihlásenie",
+    "email": "E‑mail",
+    "password": "Heslo",
+    "button": "Pokračovať"
+  },
+  "create": {
+    "title": "Vytvoriť účet (kúpiť kartu)",
+    "choose": "Vyber typ karty",
+    "submit": "Odoslať žiadosť"
+  },
+  "dashboard": {
+    "title": "Používateľský panel",
+    "cards": "Tvoje karty",
+    "logout": "Odhlásiť sa",
+    "refcode": "Tvoj referenčný kód:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

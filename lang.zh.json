@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "登录",
+    "email": "邮箱",
+    "password": "密码",
+    "button": "继续"
+  },
+  "create": {
+    "title": "创建账户（购买卡）",
+    "choose": "选择卡类型",
+    "submit": "提交请求"
+  },
+  "dashboard": {
+    "title": "用户面板",
+    "cards": "你的卡片",
+    "logout": "退出登录",
+    "refcode": "你的推荐码："
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

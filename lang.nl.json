@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Inloggen",
+    "email": "E‑mail",
+    "password": "Wachtwoord",
+    "button": "Doorgaan"
+  },
+  "create": {
+    "title": "Account aanmaken (kaart kopen)",
+    "choose": "Kies het kaarttype",
+    "submit": "Aanvraag verzenden"
+  },
+  "dashboard": {
+    "title": "Gebruikersdashboard",
+    "cards": "Je kaarten",
+    "logout": "Uitloggen",
+    "refcode": "Jouw uitnodigingscode:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

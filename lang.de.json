@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Anmelden",
+    "email": "E‑Mail",
+    "password": "Passwort",
+    "button": "Login"
+  },
+  "create": {
+    "title": "Konto erstellen (Karte kaufen)",
+    "choose": "Kartentyp auswählen",
+    "submit": "Antrag senden"
+  },
+  "dashboard": {
+    "title": "Benutzerbereich",
+    "cards": "Deine Karten",
+    "logout": "Abmelden",
+    "refcode": "Dein Empfehlungscode:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

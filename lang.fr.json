@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Se connecter",
+    "email": "E‑mail",
+    "password": "Mot de passe",
+    "button": "Connexion"
+  },
+  "create": {
+    "title": "Créer un compte (acheter une carte)",
+    "choose": "Choisissez le type de carte",
+    "submit": "Envoyer la demande"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "cards": "Vos cartes",
+    "logout": "Déconnexion",
+    "refcode": "Votre code de parrainage :"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

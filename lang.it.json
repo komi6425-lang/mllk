@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Accedi",
+    "email": "Email",
+    "password": "Password",
+    "button": "Entra"
+  },
+  "create": {
+    "title": "Crea account (acquista una carta)",
+    "choose": "Scegli il tipo di carta",
+    "submit": "Invia richiesta"
+  },
+  "dashboard": {
+    "title": "Pannello utente",
+    "cards": "Le tue carte",
+    "logout": "Esci",
+    "refcode": "Il tuo codice di invito:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

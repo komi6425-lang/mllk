@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Đăng nhập",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "button": "Tiếp tục"
+  },
+  "create": {
+    "title": "Tạo tài khoản (mua thẻ)",
+    "choose": "Chọn loại thẻ",
+    "submit": "Gửi yêu cầu"
+  },
+  "dashboard": {
+    "title": "Bảng người dùng",
+    "cards": "Thẻ của bạn",
+    "logout": "Đăng xuất",
+    "refcode": "Mã giới thiệu của bạn:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Autentificare",
+    "email": "Email",
+    "password": "Parolă",
+    "button": "Continuă"
+  },
+  "create": {
+    "title": "Creează cont (cumpără card)",
+    "choose": "Alege tipul de card",
+    "submit": "Trimite cererea"
+  },
+  "dashboard": {
+    "title": "Panou utilizator",
+    "cards": "Cardurile tale",
+    "logout": "Deconectare",
+    "refcode": "Codul tău de recomandare:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

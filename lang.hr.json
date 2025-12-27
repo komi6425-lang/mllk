@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Prijava",
+    "email": "E‑pošta",
+    "password": "Lozinka",
+    "button": "Nastavi"
+  },
+  "create": {
+    "title": "Kreiraj račun (kupi karticu)",
+    "choose": "Odaberi vrstu kartice",
+    "submit": "Pošalji zahtjev"
+  },
+  "dashboard": {
+    "title": "Korisnički panel",
+    "cards": "Tvoje kartice",
+    "logout": "Odjava",
+    "refcode": "Tvoj referal kod:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

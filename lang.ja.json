@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "ログイン",
+    "email": "メール",
+    "password": "パスワード",
+    "button": "続ける"
+  },
+  "create": {
+    "title": "アカウント作成（カード購入）",
+    "choose": "カードの種類を選択",
+    "submit": "申請を送信"
+  },
+  "dashboard": {
+    "title": "ユーザーパネル",
+    "cards": "あなたのカード",
+    "logout": "ログアウト",
+    "refcode": "あなたの紹介コード："
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

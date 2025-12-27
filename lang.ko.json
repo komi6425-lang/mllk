@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "로그인",
+    "email": "이메일",
+    "password": "비밀번호",
+    "button": "계속"
+  },
+  "create": {
+    "title": "계정 만들기 (카드 구매)",
+    "choose": "카드 유형 선택",
+    "submit": "요청 보내기"
+  },
+  "dashboard": {
+    "title": "사용자 패널",
+    "cards": "내 카드",
+    "logout": "로그아웃",
+    "refcode": "내 추천 코드:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

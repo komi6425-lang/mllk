@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Logga in",
+    "email": "E‑post",
+    "password": "Lösenord",
+    "button": "Logga in"
+  },
+  "create": {
+    "title": "Skapa konto (köp kort)",
+    "choose": "Välj korttyp",
+    "submit": "Skicka förfrågan"
+  },
+  "dashboard": {
+    "title": "Användarpanel",
+    "cards": "Dina kort",
+    "logout": "Logga ut",
+    "refcode": "Din rekommendationskod:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

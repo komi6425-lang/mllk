@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "ورود",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "button": "ادامه"
+  },
+  "create": {
+    "title": "ایجاد حساب (خرید کارت)",
+    "choose": "نوع کارت را انتخاب کنید",
+    "submit": "ارسال درخواست"
+  },
+  "dashboard": {
+    "title": "پنل کاربر",
+    "cards": "کارت‌های شما",
+    "logout": "خروج",
+    "refcode": "کد دعوت شما:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}

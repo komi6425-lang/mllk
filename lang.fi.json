@@ -1,0 +1,22 @@
+{
+  "login": {
+    "title": "Kirjaudu",
+    "email": "Sähköposti",
+    "password": "Salasana",
+    "button": "Jatka"
+  },
+  "create": {
+    "title": "Luo tili (osta kortti)",
+    "choose": "Valitse korttityyppi",
+    "submit": "Lähetä pyyntö"
+  },
+  "dashboard": {
+    "title": "Käyttäjäpaneeli",
+    "cards": "Korttisi",
+    "logout": "Kirjaudu ulos",
+    "refcode": "Suosituskoodisi:"
+  },
+  "footer": {
+    "copyright": "© BZM"
+  }
+}
